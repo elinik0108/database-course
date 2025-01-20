@@ -11,7 +11,7 @@ Clone this repository to have access to all files required to solve the labs. If
 | [Lab 0 - Intro](./lab_0/)      | 2025-01-23   | ----------   | ---------- | ---------- | 
 | [Lab 1 - SQL]         | 2025-01-30 | 2025-02-13 | 2025-03-20 | 2025-06-16|
 | [Lab 2 - CRUD]        | 2025-02-06 | 2025-03-06 | 2025-03-20 | 2025-06-16||
-| [Lab 3 - XPATH/XQUERY]| 2025-02-20 | 2025-03-13 | 2025-03-27 | 2025-06-16|
+| [Lab 3 - XPATH/XQUERY]| 2025-02-27 | 2025-03-13 | 2025-03-27 | 2025-06-16|
 
 *Please note that Lab 0 is not obligatory, however it is strongly recommended to have done it before Lab 1 is published.*
 
