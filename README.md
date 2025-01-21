@@ -15,8 +15,36 @@ Clone this repository to have access to all files required to solve the labs. If
 
 *Please note that Lab 0 is not obligatory, however it is strongly recommended to have done it before Lab 1 is published.*
 
+## Query Specification Format
 
-## Links and other information
+What: describes the query, and may become very specific. Read carefully to avoid missing important details.
+```sql
+/*
+What:   Select the names and prices without decimals,
+        of all clothing in the category 'Womens Sportswear'
+        excluding products supplied by the country of 'Germany'. 
+        Order by price descending and group by country.
+*/
+```
+
+Format: Line brackets are used to show the columns and order. Only queries ordering the columns as specified are accepted.
+
+```sql
+/*
+What: ...
+Format: category_id | product_name | units_in_stock
+*/
+```
+
+Format: Stars are used to declare name changes for columns. Only queries naming the columns as specified are accepted.
+```sql
+/*
+What: ...
+Format: * category * | product_name | * in_stock *
+```
+
+
+# Links and other information
 * All labs are handed in using [labres](https://webapps.cs.umu.se/labresults/v2/handin.php?courseid=576)
 * Help list for tutoring sessions [Tutorqueue] Link coming soon
 * PostgreSQL [documentation](https://www.postgresql.org/docs/14/index.html)
