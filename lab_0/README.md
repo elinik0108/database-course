@@ -33,8 +33,9 @@ Open a terminal and ssh into the school network with the command: <br>
 `git clone git@git.cs.umu.se:courses/5dv202vt25.git`
 2. Navigate to the northwind folder.<br>
 `cd 5dv202vt25/lab_0/northwind_psql/`.
-3. Connect to your postgresql database account using: <br>`psql -U DBUSERNAME -h postgres DBUSERNAME` <br>
-*You should have received these in the email*
+3. Connect to your postgresql database account using: <br>
+`psql -U DBUSERNAME -h postgres DBUSERNAME` <br>
+*You can use the command found in the email*
 4. You will then be prompted to enter your password, also given in the email.
 5. You are now be inside the PostgreSQL command-line interface.
 6. **SIDENOTE** If you want to know what the psql command can do (or simply want a nice tool for understanding commands), type the command `tldr --update` then `tldr psql` before connecting. 
@@ -47,9 +48,30 @@ Open a terminal and ssh into the school network with the command: <br>
 3. Verify you see multiple tables (e.g. products, orders, etc.)
 4. Run the sample query: <br>
 `SELECT * FROM categories;`
+5. Press `q` to stop viewing results.
+6. Type `exit` to quit PSQL. <br>
 
-### If you have problems
+To access this database again simply open PSQL again: <br>
+`psql -U DBUSERNAME -h postgres DBUSERNAME`
+
+## If you have problems with the Pre-requisites
+If you can not find a solution to your problem here, send an email describing you issue to `5dv202vt25-handl@cs.umu.se` or use the tutoring hours.
+
+
 #### Connecting 
+1. If you are unable to clone the git repository, make sure you have added your public SSH key to your GitLab. 
+    + Make sure you are in your home folder, this is the same folder you land in once you SSH in. If unsure, run these commands:<br>
+    `exit`<br>
+    `ssh [Your CS username]@itchy.cs.umu.se`
+    + Generate SSH key with:<br>
+    `ssh-keygen -t ed25519`
+    + Press enter if you want to use the default naming, or specify and press enter.
+    + Copy the public key by printing the output to the console with:<br>
+    `cat [FILENAME].pub`
+    + On your browser, go to your [GitLab keys](https://git.cs.umu.se/-/user_settings/ssh_keys)
+    + Press `Add new key`
+    + Paste the copied content in the `Key` field.
+    + Press `Add key`
 
 #### Building
 1. If building fails, make sure that the outer shell is in the correct path with the command `\! ls`). This command simply runs the commands in the sql file.
@@ -91,7 +113,27 @@ SELECT DISTINCT e2.first_name, e2.last_name
 </details>
 
 ## Formatting output
-To be continued
+Always refer to the global [README](../README.md) if you are unsure about specified format for the output.
++ In order:
+    + | category_id | product_name | units_in_stock |
++ Rename the columns: 
+    + | * category * | * name * | * in_stock * |
+
+Example solutions:
+<details>
+    <summary>Solution 1</summary>
+
+```sql
+SELECT category_id, product_name, units_in_stock FROM products;
+```
+</details>
+<details>
+    <summary>Solution 2</summary>
+
+```sql
+SELECT category_id as category, product_name as name, units_in_stock as in_stock FROM products;
+```
+</details>
 
 
 ## Tips
