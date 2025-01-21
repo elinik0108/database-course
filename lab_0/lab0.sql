@@ -11,45 +11,13 @@ SELECT product_name FROM products;
 SELECT 'END'; -- Do not remove
 
 
-SELECT 'Query 1'; -- Do not remove
-/*
-    TBA
-*/
-
-SELECT 'END'; -- Do not remove
-
-
-SELECT 'Query 2'; -- Do not remove
-/*
-    TBA
-*/
-
-SELECT 'END'; -- Do not remove
-
-
-SELECT 'Query 3'; -- Do not remove
-/*
-    TBA
-*/
-
-SELECT 'END'; -- Do not remove
-
-
-SELECT 'Query 4'; -- Do not remove
-/*
-    TBA
-*/
-
-SELECT 'END'; -- Do not remove
-
-
 /*
     Below, we will be looking at the formatting of answers. This will be
     of importance 
 */
 
 
-SELECT 'Query 5'; -- Do not remove
+SELECT 'Query 1'; -- Do not remove
 /*
     Select the names and prices of all products, in two columns
     (i.e. the answer should be on the form |apple|50|)
@@ -58,7 +26,7 @@ SELECT 'Query 5'; -- Do not remove
 SELECT 'END'; -- Do not remove
 
 
-SELECT 'Query 6'; -- Do not remove
+SELECT 'Query 2'; -- Do not remove
 /*
     Do the same again, but now flip the order of name and price
     (i.e. the answer should be on the form |50|apple|)
@@ -67,7 +35,7 @@ SELECT 'Query 6'; -- Do not remove
 SELECT 'END'; -- Do not remove
 
 
-SELECT 'Query 7'; -- Do not remove
+SELECT 'Query 3'; -- Do not remove
 /*
     Do the same again, but now get the result in only one column,
     with the two values separated by a comma
@@ -77,10 +45,65 @@ SELECT 'Query 7'; -- Do not remove
 SELECT 'END'; -- Do not remove
 
 
-SELECT 'Query 8'; -- Do not remove
+SELECT 'Query 4'; -- Do not remove
 /*
     Do the same as in Query 7, but rename the resulting column to "Query 8 results"
     (i.e. the answer's header should say "Query 8 results")
+*/
+
+SELECT 'END'; -- Do not remove
+
+
+/*
+    Below, we will be introducing you to different SQL statements. 
+*/
+
+
+SELECT 'Query 1'; -- Do not remove
+/*
+    WHERE, AND, NOT
+    What: Select the products from the category with ID 1 that have not been discontinued.
+    Format: none (SELECT *)
+*/
+
+SELECT 'END'; -- Do not remove
+
+
+SELECT 'Query 2'; -- Do not remove
+/*
+    COUNT(attribute), GROUP BY(attribute)
+    What: Select the number of products within each category.
+    Format: category_id | * count * 
+*/
+
+SELECT 'END'; -- Do not remove
+
+
+SELECT 'Query 3'; -- Do not remove
+/*
+    HAVING
+    What: Repeat 2, but only those categories with more than 3 products.
+    Format: category_id | * count * 
+*/
+
+SELECT 'END'; -- Do not remove
+
+
+SELECT 'Query 4'; -- Do not remove
+/*
+    HAVING
+    What: Repeat 3, order the by count descending.
+    Format: category_id | * count * 
+*/
+
+SELECT 'END'; -- Do not remove
+
+
+SELECT 'Query 4'; -- Do not remove
+/*
+    FROM (multiple tables)
+    What: Repeat 2, this time using the category name.
+    Format: category_name | * count * 
 */
 
 SELECT 'END'; -- Do not remove
