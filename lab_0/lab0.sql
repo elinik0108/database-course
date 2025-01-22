@@ -59,7 +59,7 @@ SELECT 'END'; -- Do not remove
 */
 
 
-SELECT 'Query 1'; -- Do not remove
+SELECT 'Query 5'; -- Do not remove
 /*
     WHERE, AND, NOT
     What: Select the products from the category with ID 1 that have not been discontinued.
@@ -69,7 +69,7 @@ SELECT 'Query 1'; -- Do not remove
 SELECT 'END'; -- Do not remove
 
 
-SELECT 'Query 2'; -- Do not remove
+SELECT 'Query 6'; -- Do not remove
 /*
     COUNT(attribute), GROUP BY(attribute)
     What: Select the number of products within each category.
@@ -79,30 +79,40 @@ SELECT 'Query 2'; -- Do not remove
 SELECT 'END'; -- Do not remove
 
 
-SELECT 'Query 3'; -- Do not remove
+SELECT 'Query 7'; -- Do not remove
 /*
     HAVING
-    What: Repeat 2, but only those categories with more than 3 products.
+    What: Repeat 6, but only those categories with more than 3 products.
     Format: category_id | * count * 
 */
 
 SELECT 'END'; -- Do not remove
 
 
-SELECT 'Query 4'; -- Do not remove
+SELECT 'Query 8'; -- Do not remove
 /*
-    HAVING
-    What: Repeat 3, order the by count descending.
+    ORDER BY
+    What: Repeat 7, order the by count descending.
     Format: category_id | * count * 
 */
 
 SELECT 'END'; -- Do not remove
 
 
-SELECT 'Query 4'; -- Do not remove
+SELECT 'Query 9'; -- Do not remove
 /*
     FROM (multiple tables)
-    What: Repeat 2, this time using the category name.
+    What: Repeat 8, this time using the category name.
+    Format: category_name | * count * 
+*/
+
+SELECT 'END'; -- Do not remove
+
+
+SELECT 'Query 10'; -- Do not remove
+/*
+    JOIN
+    What: Repeat 9, without selecting from categories, use join instead.
     Format: category_name | * count * 
 */
 
