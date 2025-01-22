@@ -47,8 +47,8 @@ SELECT 'END'; -- Do not remove
 
 SELECT 'Query 4'; -- Do not remove
 /*
-    Do the same as in Query 7, but rename the resulting column to "Query 8 results"
-    (i.e. the answer's header should say "Query 8 results")
+    Do the same as in Query 7, but rename the resulting column to "query_8_results"
+    (i.e. the answer's header should say "query_8_results")
 */
 
 SELECT 'END'; -- Do not remove
@@ -62,7 +62,7 @@ SELECT 'END'; -- Do not remove
 SELECT 'Query 5'; -- Do not remove
 /*
     WHERE, AND, NOT
-    What: Select the products from the category with ID 1 that have not been discontinued.
+    What: Select the products from the category with ID 1 and where discontinued equals 1.
     Format: none (SELECT *)
 */
 
@@ -82,7 +82,7 @@ SELECT 'END'; -- Do not remove
 SELECT 'Query 7'; -- Do not remove
 /*
     HAVING
-    What: Repeat 6, but only those categories with more than 3 products.
+    What: Repeat 6, but only those categories with less than 10 products.
     Format: category_id | * count * 
 */
 
@@ -92,7 +92,7 @@ SELECT 'END'; -- Do not remove
 SELECT 'Query 8'; -- Do not remove
 /*
     ORDER BY
-    What: Repeat 7, order the by count descending.
+    What: Repeat 7, order the by count ascending.
     Format: category_id | * count * 
 */
 
@@ -102,7 +102,7 @@ SELECT 'END'; -- Do not remove
 SELECT 'Query 9'; -- Do not remove
 /*
     FROM (multiple tables)
-    What: Repeat 8, this time using the category name.
+    What: Select the number of products within each category, using the category name.
     Format: category_name | * count * 
 */
 
