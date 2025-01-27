@@ -47,8 +47,8 @@ SELECT 'END'; -- Do not remove
 
 SELECT 'Query 4'; -- Do not remove
 /*
-    Do the same as in Query 7, but rename the resulting column to "query_8_results"
-    (i.e. the answer's header should say "query_8_results")
+    Do the same as in Query 3, but rename the resulting column to "query_4_results"
+    (i.e. the answer's header should say "query_4_results")
 */
 
 SELECT 'END'; -- Do not remove
