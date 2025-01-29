@@ -15,6 +15,29 @@ Clone this repository to have access to all files required to solve the labs. If
 
 *Please note that Lab 0 is not obligatory, however it is strongly recommended to have done it before Lab 1 is published.*
 
+# SQL Labs
+The labs are available in the .sql files, called "lab[lab_number].sql. The labs consists out of filling in the ```SELECT``` queries. You should not remove anything from the file! See example below:
+
+### Before you add your answer:
+```sql
+SELECT 'Query 0'; -- Do not remove
+/*
+    What:       Select the product names of all products (example)
+    Format:     none
+*/
+SELECT 'END'; -- Do not remove
+```
+### After you add your answer:
+```sql
+SELECT 'Query 0'; -- Do not remove
+/*
+    What:       Select the product names of all products (example)
+    Format:     none
+*/
+SELECT product_name FROM products;
+SELECT 'END'; -- Do not remove
+```
+
 ## Query Specification Format
 
 What: describes the query, and may become very specific. Read carefully to avoid missing important details.

@@ -1,4 +1,26 @@
 # Lab 0: Introduction
+The lab is available in the .sql file [lab0.sql](lab0.sql). The lab consists out of filling in the ```SELECT``` queries. You should not remove anything from the file! See example below:
+
+### Before you add your answer:
+```sql
+SELECT 'Query 0'; -- Do not remove
+/*
+    What:       Select the product names of all products (example)
+    Format:     none
+*/
+SELECT 'END'; -- Do not remove
+```
+### After you add your answer:
+```sql
+SELECT 'Query 0'; -- Do not remove
+/*
+    What:       Select the product names of all products (example)
+    Format:     none
+*/
+SELECT product_name FROM products;
+SELECT 'END'; -- Do not remove
+```
+
 This lab is a warm-up exercise to verify that you can connect to your PostgreSQL
 database account, create a database and execute some simple SQL commands and **how to format output**. 
 
