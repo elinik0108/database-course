@@ -12,7 +12,7 @@
 
 SELECT 'Query 0'; -- Do not remove
 -- Select the product names of all products
-SELECT productname FROM products;
+SELECT product_name FROM products;
 
 SELECT 'END'; -- Do not remove
 
