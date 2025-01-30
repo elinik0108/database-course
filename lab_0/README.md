@@ -36,7 +36,22 @@ Is not the same as:
 |---|---|---|
 |1|2013-01-01|Adam|
 
+## Requirements
 
+- You may work **alone or in pairs.**
+- Do not use generative AI (ChatGPT, or similar)
+- You are not allowed to use hard coded IDs.
+- You must not use temporary tables.
+- You must format your SQL in a readable way. The most important thing here is to be consistent.
+  - **Tip:** Use an automatic formatter if you want.
+- Try to answer all given queries.
+
+****All submissions, even if they do not pass the auto-grading will receive feedback.****
+
+## Submission
+
+Once you are finished, fill in your answers in
+the attached file and upload the file to [labres](https://webapps.cs.umu.se/labresults/v2/handin.php?courseid=576). If you are working with a friend, make sure to add their username to the group when submitting your solution.
 
 ## Pre-requisites
 
