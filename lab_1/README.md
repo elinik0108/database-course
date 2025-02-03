@@ -44,7 +44,7 @@ You shoud have completed Lab 0 prior to starting, otherwise you may miss importa
 ## Submission
 
 Once you are finished, fill in your answers in
-the attached file and upload the file to [labres](https://webapps.cs.umu.se/labresults/v2/handin.php?courseid=576). If you are working with a friend, make sure to add their username to the group when submitting your solution.
+the attached file and upload the file to [labres](https://webapps.cs.umu.se/labresults/v2/handin.php?courseid=576). If you are working with a friend, make sure to add their username to the group when submitting your solution. The number of tries is not limited, meaning you can submit how many times you want until the deadline.
 
 ## Note
 PostgreSQL is a dialect of SQL. Most syntax is identical to other dialects but it is not always the case. If you search for guidance on the internet, make sure you search for PostgreSQL specific documentation.
