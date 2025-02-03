@@ -75,6 +75,7 @@ SELECT 'END'; -- Do not remove
 SELECT 'Query 7'; -- Do not remove
 /*
     What:       List the product name and category of the products which have no orders between 1996-07-10 and 1996-09-09.
+                Exclude duplicates and order by product_name ascending.
     Format:     | product_name | category_name | 
 */
 
