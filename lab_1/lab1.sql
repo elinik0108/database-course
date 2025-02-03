@@ -56,6 +56,7 @@ SELECT 'Query 5'; -- Do not remove
 /*
     What:       Retrieve the number of orders placed by each customer and ordered by the number of orders for
                 each customer in descending order.
+                OBS: There exists orders for which customer_id is NULL, include these and let customer_id be NULL.
     Format:     | customer_id | * order_count * |
 */
 
