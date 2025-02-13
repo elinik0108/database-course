@@ -83,8 +83,8 @@ SELECT 'Query 9';
 
 
 SELECT 'Query 10';
-/*
-    What:       Give names and titles of all the employees under the authority of Andrew Fuller.
-                Note that if we added additional employees that were any level below Andrew, they should be included in this result
-    Format:     | first_name | last_name |        * reports_to *        |
- */
+/*  
+    What:       Give names and who they report to of all the employees under the authority of Andrew Fuller.  
+                Note that if we added additional employees that were any level below Andrew, they should be included in this result  
+    Format:     | first_name | last_name | * reports_to * |  
+*/ 
