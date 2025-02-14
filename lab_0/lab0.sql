@@ -13,7 +13,7 @@ SELECT 'END'; -- Do not remove
 
 /*
     Below, we will be looking at the formatting of answers. This will be
-    of importance 
+    of importance
 */
 
 
@@ -23,6 +23,11 @@ SELECT 'Query 1'; -- Do not remove
     (i.e. the answer should be on the form |apple|50|)
 */
 
+SELECT name, price
+
+FROM products
+
+
 SELECT 'END'; -- Do not remove
 
 
@@ -31,6 +36,7 @@ SELECT 'Query 2'; -- Do not remove
     Do the same again, but now flip the order of name and price
     (i.e. the answer should be on the form |50|apple|)
 */
+SELECT price, name FROM products;
 
 SELECT 'END'; -- Do not remove
 
@@ -41,6 +47,7 @@ SELECT 'Query 3'; -- Do not remove
     with the two values separated by a comma
     (i.e. the answer should be on the form (apple,50))
 */
+SELECT '(' || name || ',' || price || ')' FROM products;
 
 SELECT 'END'; -- Do not remove
 
@@ -51,11 +58,13 @@ SELECT 'Query 4'; -- Do not remove
     (i.e. the answer's header should say "query_4_results")
 */
 
+SELECT '(' || name || ',' || price || ')' as query_4_results FROM products;
+
 SELECT 'END'; -- Do not remove
 
 
 /*
-    Below, we will be introducing you to different SQL statements. 
+    Below, we will be introducing you to different SQL statements.
 */
 
 
@@ -66,6 +75,9 @@ SELECT 'Query 5'; -- Do not remove
     Format: none (SELECT *)
 */
 
+SELECT * FROM products
+WHERE category_id = 1 AND discontinued = 1;
+
 SELECT 'END'; -- Do not remove
 
 
@@ -73,8 +85,11 @@ SELECT 'Query 6'; -- Do not remove
 /*
     COUNT(attribute), GROUP BY(attribute)
     What: Select the number of products within each category.
-    Format: category_id | * count * 
+    Format: category_id | * count *
 */
+
+SELECT category_id, COUNT(*) AS amount
+FROM products GROUP BY category_id;
 
 SELECT 'END'; -- Do not remove
 
@@ -83,8 +98,11 @@ SELECT 'Query 7'; -- Do not remove
 /*
     HAVING
     What: Repeat 6, but only those categories with less than 10 products.
-    Format: category_id | * count * 
+    Format: category_id | * count *
 */
+SELECT category_id, COUNT(*) AS amount
+FROM products GROUP BY category_id
+HAVING COUNT(*) < 10;
 
 SELECT 'END'; -- Do not remove
 
@@ -93,8 +111,12 @@ SELECT 'Query 8'; -- Do not remove
 /*
     ORDER BY
     What: Repeat 7, order the by count ascending.
-    Format: category_id | * count * 
+    Format: category_id | * count *
 */
+SELECT category_id, COUNT(*) AS amount
+FROM products GROUP BY category_id
+HAVING COUNT(*) < 10
+ORDER BY amount ASC;
 
 SELECT 'END'; -- Do not remove
 
@@ -103,8 +125,12 @@ SELECT 'Query 9'; -- Do not remove
 /*
     FROM (multiple tables)
     What: Select the number of products within each category, using the category name.
-    Format: category_name | * count * 
+    Format: category_name | * count *
 */
+SELECT category_name, COUNT(*) AS count
+FROM products
+GROUP BY category_name;
+
 
 SELECT 'END'; -- Do not remove
 
@@ -113,7 +139,12 @@ SELECT 'Query 10'; -- Do not remove
 /*
     JOIN
     What: Repeat 9, without selecting from categories, use join instead.
-    Format: category_name | * count * 
+    Format: category_name | * count *
 */
+
+SELECT c.category_name, COUNT(*) AS count
+FROM products p
+JOIN categories c ON p.category_id = c.category_id
+GROUP BY c.category_name;
 
 SELECT 'END'; -- Do not remove
