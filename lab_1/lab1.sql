@@ -99,11 +99,10 @@ SELECT 'Query 9'; -- Do not remove
 
 SELECT 'END'; -- Do not remove
 
-SELECT 'Query 10'; -- Do not remove
-/*
-    What:       Give names and titles of all the employees under the authority of Andrew Fuller.
-                Note that if we added additional employees that were any level below Andrew, they should be included in this result
-    Format:     | first_name | last_name |        * reports_to *        |
- */
-
+SELECT 'Query 10'; -- Do not remove 
+/*  
+    What:       Give names and who they report to of all the employees under the authority of Andrew Fuller.  
+                Note that if we added additional employees that were any level below Andrew, they should be included in this result  
+    Format:     | first_name | last_name | * reports_to * |  
+*/ 
 SELECT 'END'; -- Do not remove

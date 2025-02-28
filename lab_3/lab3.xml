@@ -1,0 +1,73 @@
+<html>
+    <head>
+        <meta charset="UTF-8"/>
+    </head> 
+    <body>
+        {    
+        let $sr := doc("sr.xml")
+        return
+        <div>
+            <h2>0. Example query: Names of all channels of type Rikskanal</h2>
+            <ul id="query0">
+                {
+                    for $c in $sr/sr/channels/channel
+                        where $c/channeltype = "Rikskanal"
+                        return <li>{string($c/name)}</li>
+                }
+            </ul>
+
+            <h2>1. List the distinct categories of the channel with the id 226</h2>
+            <ul id="query1">
+                {
+                    <li>{concat('your',' answer')}</li>
+                }
+            </ul>
+
+            <h2>2. List the distinct names of the editors of broadcasts with the duration time greater than 3000</h2>
+            <ul id="query2">
+                {
+                    <li>{concat('your',' answer')}</li>
+                }
+            </ul>
+
+            <h2>3. List the total numbers of categories for the channel with the ID 132</h2>
+            <ul id="query3">
+                {
+                    <li>{concat('your',' answer')}</li>
+                }
+            </ul>
+
+            <h2>4. List editors of channel P2, along with the amount of distinct categories</h2>
+            <ul id="query4">
+                {
+                    <li>{concat('your',' answer')}</li>
+                }
+            </ul>
+            <h2>5. List the distinct editors who have never worked on channel P4 Live</h2>
+            <ul id="query5">
+                {
+                    <li>{concat('your',' answer')}</li>
+                }
+            </ul>
+            <h2>6. List the top 7 programs in terms of highest duration time in January,2019</h2>
+            <ul id="query6">
+                {
+                    <li>{concat('your',' answer')}</li>
+                }
+            </ul>
+            <h2>7. List the oldest broadcast date with the category 'Dokumentär'.</h2>
+            <ul id="query7">
+                {
+                    <li>{concat('your',' answer')}</li>
+                }
+            </ul>
+            <h2>8. List the first 5 best editors in terms of highest total broadcast time of programs with category ID 12</h2>
+            <ul id="query8">
+                {
+                    <li>{concat('your',' answer')}</li>
+                }
+            </ul>
+        </div>
+        }
+    </body>
+</html>
